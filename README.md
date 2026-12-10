@@ -1,1 +1,1 @@
-# Projeto-de-Sistema-para-RU-FECIC2026
+# Projetos/ Exercicios em Python
