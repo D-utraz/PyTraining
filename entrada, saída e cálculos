@@ -1,0 +1,49 @@
+1. Mostre a mensagem Olá, mundo!.
+
+print("Olá, mundo")
+
+2. Peça o nome do usuário e cumprimente-o.
+
+nome = input("Qual seu nome? ")
+print("Olá",nome)
+
+3. Peça nome e idade e mostre os dois numa frase.
+
+nome = input("Qual seu nome? ")
+idade = input("Qual sua idade? ")
+print("Olá,",nome,idade,"anos")
+
+4. Leia dois números e mostre a soma.
+
+num1, num2 = int(input("Digite o primeiro numero: ")),int(input("Digite o segundo numero: "))
+num1 = num1+num2
+print("Soma:",num1)
+
+5. Leia dois números e mostre soma, subtração, multiplicação e divisão.
+
+num1, num2 = int(input("Digite o primeiro numero: ")),int(input("Digite o segundo numero: "))
+soma = num1+num2
+print("Soma:",soma)
+Subtracao = num1-num2
+print("Subtracao:",Subtracao)
+Divisao = num1*num2
+print("Multiplicacao:",Divisao)
+Multiplicacao = num1/num2
+print("Divisao:",Multiplicacao)
+
+6. Leia um número e mostre o dobro, o triplo e a metade.
+
+7. Leia largura e altura de um retângulo e calcule a área.
+8. Leia a base e a altura de um triângulo e calcule a área.
+9. Leia o raio de um círculo e calcule a área.
+10. Leia uma temperatura em Celsius e converta para Fahrenheit.
+11. Converta uma temperatura em Fahrenheit para Celsius.
+12. Leia uma distância em quilômetros e converta para metros e centímetros.
+13. Leia um valor em reais e mostre quanto seria com 10% de desconto.
+14. Leia um preço e uma porcentagem de desconto e calcule o valor final.
+15. Leia um salário e calcule um aumento percentual.
+16. Leia quatro notas e mostre a média.
+17. Leia o total de dias e converta para anos, meses e dias aproximados.
+18. Leia um número de segundos e converta para horas, minutos e segundos.
+19. Leia um valor em reais e uma cotação informada pelo usuário; calcule a conversão.
+20. Leia dois números e troque os valores entre eles.
