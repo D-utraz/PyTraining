@@ -33,15 +33,57 @@ print("Divisao:",Multiplicacao)
 
 6. Leia um número e mostre o dobro, o triplo e a metade.
 
+num = int(input("Digite um numero:"))
+print("Dobro:",num*2)
+print("Triplo:",num*3)
+print("Metade:",num/2)
+
 7. Leia largura e altura de um retângulo e calcule a área.
+
+largura,altura = int(input("Digite a largura:")), int(input("Digite a altura:"))
+print("Area:",largura*altura)
+
 8. Leia a base e a altura de um triângulo e calcule a área.
+
+base,altura = int(input("Digite a base:")), int(input("Digite a altura:"))
+print("Area:",base*altura/2)
+
 9. Leia o raio de um círculo e calcule a área.
+
+raio = int(input("Digite o raio:"))
+print("Area:",2**raio*3.14) 
+
 10. Leia uma temperatura em Celsius e converta para Fahrenheit.
+
+temperatura = int(input("Digite a temperatura:"))
+print("Conversao:",1.8*temperatura+32)
+
 11. Converta uma temperatura em Fahrenheit para Celsius.
+
+temperatura = int(input("Digite a temperatura:"))
+print("Conversao:",(temperatura-32)/1.8)
+
 12. Leia uma distância em quilômetros e converta para metros e centímetros.
+
+km = int(input("Digite a distancia:"))
+print("Metros:",km*100)
+print("Centimetros:",km*100000)
+
 13. Leia um valor em reais e mostre quanto seria com 10% de desconto.
+
+valor = float(input("Valor produto:"))
+print("Promocao:",valor*0.9)
+
 14. Leia um preço e uma porcentagem de desconto e calcule o valor final.
+
+valor, desconto = float(input("Valor produto:")),float(input("Porcentagem desconto:"))
+print("Valor final:",valor - (valor*desconto/100))
+
 15. Leia um salário e calcule um aumento percentual.
+
+salario, aumento = float(input("Valor salario:")),float(input("Aumento percentual:"))
+print("Valor final:",salario * (1 + aumento / 100))
+
 16. Leia quatro notas e mostre a média.
 17. Leia o total de dias e converta para anos, meses e dias aproximados.
 18. Leia um número de segundos e converta para horas, minutos e segundos.
