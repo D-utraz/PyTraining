@@ -1,6 +1,7 @@
-Exercicios em Python
+Exercicios em Python 
 
 Iniciante: entrada, saída e cálculos
+
 1. Mostre a mensagem Olá, mundo!.
 2. Peça o nome do usuário e cumprimente-o.
 3. Peça nome e idade e mostre os dois numa frase.
@@ -21,7 +22,9 @@ Iniciante: entrada, saída e cálculos
 18. Leia um número de segundos e converta para horas, minutos e segundos.
 19. Leia um valor em reais e uma cotação informada pelo usuário; calcule a conversão.
 20. Leia dois números e troque os valores entre eles.
+
 Condições
+
 21. Leia um número e diga se é positivo, negativo ou zero.
 22. Diga se um número é par ou ímpar.
 23. Leia dois números e mostre o maior.
@@ -42,7 +45,9 @@ Condições
 38. Leia uma letra e diga se é vogal ou consoante.
 39. Leia uma data (dia, mês e ano) e verifique se o mês é válido.
 40. Leia três ângulos e verifique se podem formar um triângulo.
+
 Laços de repetição
+
 41. Mostre os números de 1 a 10 usando for.
 42. Mostre os números de 10 a 1 usando while.
 43. Mostre todos os números pares de 1 a 100.
@@ -63,7 +68,9 @@ Laços de repetição
 58. Inverta os dígitos de um número. Exemplo: 1234 vira 4321.
 59. Crie um jogo de adivinhação com tentativas limitadas.
 60. Faça uma contagem regressiva para o lançamento de um foguete.
+
 Strings
+
 61. Leia uma frase e mostre quantos caracteres ela tem.
 62. Conte quantas palavras existem numa frase.
 63. Mostre uma frase toda em maiúsculas e depois em minúsculas.
@@ -79,46 +86,52 @@ Strings
 73. Oculte parte de um email, mantendo alguns caracteres visíveis.
 74. Crie um contador de palavras que ignore pontuação.
 75. Leia uma frase e mostre cada palavra numa linha diferente.
+
 Listas
-76. Leia cinco números e guarde-os numa lista.
-77. Mostre o maior e o menor valor de uma lista.
-78. Calcule a soma e a média dos valores de uma lista.
-79. Conte quantos números pares existem numa lista.
-80. Crie uma nova lista com os valores em ordem inversa.
-81. Remova valores repetidos de uma lista.
-82. Verifique se um valor está numa lista.
-83. Separe números pares e ímpares em duas listas.
-84. Ordene uma lista sem usar sort().
-85. Encontre o segundo maior valor de uma lista.
-86. Leia nomes até o usuário digitar fim e depois mostre-os em ordem alfabética.
-87. Crie uma lista de compras que permita adicionar e remover itens.
-88. Faça um sorteio de um nome de uma lista.
-89. Simule o lançamento de um dado 1.000 vezes e conte os resultados.
-90. Crie um jogo de pedra, papel e tesoura contra o computador.
+
+77. Leia cinco números e guarde-os numa lista.
+78. Mostre o maior e o menor valor de uma lista.
+79. Calcule a soma e a média dos valores de uma lista.
+80. Conte quantos números pares existem numa lista.
+81. Crie uma nova lista com os valores em ordem inversa.
+82. Remova valores repetidos de uma lista.
+83. Verifique se um valor está numa lista.
+84. Separe números pares e ímpares em duas listas.
+85. Ordene uma lista sem usar sort().
+86. Encontre o segundo maior valor de uma lista.
+87. Leia nomes até o usuário digitar fim e depois mostre-os em ordem alfabética.
+88. Crie uma lista de compras que permita adicionar e remover itens.
+89. Faça um sorteio de um nome de uma lista.
+90. Simule o lançamento de um dado 1.000 vezes e conte os resultados.
+91. Crie um jogo de pedra, papel e tesoura contra o computador.
+
 Funções e dicionários
-91. Crie uma função que receba dois números e devolva a soma.
-92. Crie uma função que diga se um número é par.
-93. Crie uma função para calcular o fatorial.
-94. Crie uma função para converter Celsius em Fahrenheit.
-95. Crie uma função que receba uma lista e devolva o maior valor.
-96. Guarde nome, idade e cidade de uma pessoa num dicionário.
-97. Crie um cadastro de contatos com nome e telefone.
-98. Conte quantas vezes cada palavra aparece num texto.
-99. Crie um inventário de produtos com nome, quantidade e preço.
-100. Faça um programa de notas que guarde alunos e médias.
+
+92. Crie uma função que receba dois números e devolva a soma.
+93. Crie uma função que diga se um número é par.
+94. Crie uma função para calcular o fatorial.
+95. Crie uma função para converter Celsius em Fahrenheit.
+96. Crie uma função que receba uma lista e devolva o maior valor.
+97. Guarde nome, idade e cidade de uma pessoa num dicionário.
+98. Crie um cadastro de contatos com nome e telefone.
+99. Conte quantas vezes cada palavra aparece num texto.
+100. Crie um inventário de produtos com nome, quantidade e preço.
+101. Faça um programa de notas que guarde alunos e médias.
+
 Arquivos e projetos pequenos
-101. Grave uma lista de tarefas num arquivo de texto.
-102. Leia um arquivo e conte suas linhas e palavras.
-103. Salve nomes e emails de contatos num arquivo CSV.
-104. Leia um CSV de notas e calcule a média da turma.
-105. Crie uma agenda de contatos que carregue e salve os dados em arquivo.
-106. Faça uma calculadora com menu para repetir operações.
-107. Crie um conversor de unidades com opções num menu.
-108. Faça um programa para controlar despesas mensais.
-109. Crie um quiz com perguntas, respostas e pontuação.
-110. Faça um jogo da velha para duas pessoas.
-111. Crie um gerador de senhas aleatórias.
-112. Faça uma lista de tarefas com opções para adicionar, concluir e apagar tarefas.
-113. Crie um programa que organize arquivos por extensão — teste primeiro numa pasta de exemplo.
-114. Faça um controle de estoque simples.
-115. Crie um sistema de chamados de suporte com número, descrição e estado.
+
+103. Grave uma lista de tarefas num arquivo de texto.
+104. Leia um arquivo e conte suas linhas e palavras.
+105. Salve nomes e emails de contatos num arquivo CSV.
+106. Leia um CSV de notas e calcule a média da turma.
+107. Crie uma agenda de contatos que carregue e salve os dados em arquivo.
+108. Faça uma calculadora com menu para repetir operações.
+109. Crie um conversor de unidades com opções num menu.
+110. Faça um programa para controlar despesas mensais.
+111. Crie um quiz com perguntas, respostas e pontuação.
+112. Faça um jogo da velha para duas pessoas.
+113. Crie um gerador de senhas aleatórias.
+114. Faça uma lista de tarefas com opções para adicionar, concluir e apagar tarefas.
+115. Crie um programa que organize arquivos por extensão — teste primeiro numa pasta de exemplo.
+116. Faça um controle de estoque simples.
+117. Crie um sistema de chamados de suporte com número, descrição e estado.
