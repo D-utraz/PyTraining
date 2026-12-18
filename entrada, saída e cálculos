@@ -85,7 +85,21 @@ salario, aumento = float(input("Valor salario:")),float(input("Aumento percentua
 print("Valor final:",salario * (1 + aumento / 100))
 
 16. Leia quatro notas e mostre a média.
+
+nota1,nota2,nota3,nota4 = int(input("Digite a nota 1:")), int(input("Digite a nota 2:")), int(input("Digite a nota 3:")), int(input("Digite a nota 4:"))
+print("Media: ",(nota1+nota2+nota3+nota4)/4)
+
 17. Leia o total de dias e converta para anos, meses e dias aproximados.
+
+totalDias = int(input("Digite o total de dias:"))
+resto = totalDias % 365
+print("Anos: ",totalDias // 365," Meses: ",resto//30," Dias: ",resto%30)
+
 18. Leia um número de segundos e converta para horas, minutos e segundos.
+
+totalSegundos = int(input("Digite o total de segundos:"))
+resto = totalSegundos % 3600
+print("Horas: ",totalSegundos // 3600," Minutos: ",resto//60," Segundos: ",resto%60)
+
 19. Leia um valor em reais e uma cotação informada pelo usuário; calcule a conversão.
 20. Leia dois números e troque os valores entre eles.
