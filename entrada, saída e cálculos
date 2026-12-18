@@ -102,4 +102,16 @@ resto = totalSegundos % 3600
 print("Horas: ",totalSegundos // 3600," Minutos: ",resto//60," Segundos: ",resto%60)
 
 19. Leia um valor em reais e uma cotação informada pelo usuário; calcule a conversão.
+
+valor,cotacao = int(input("Digite o valor em reais:")), float(input("Digite a cotacao:"))
+print("Valor convertido",valor*cotacao)
+
 20. Leia dois números e troque os valores entre eles.
+
+valor1,valor2 = int(input("Digite o valor 1:")), float(input("Digite o valor 2:"))
+aux = valor1
+valor1 = valor2
+valor2 = aux
+print("Valor 1:",valor1)
+print("Valor 2:",valor2)
+
